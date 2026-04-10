@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Task Manager</h1>
+
+<!-- Filter Buttons -->
+<button onclick="loadTasks()">All</button>
+<button onclick="filterTasks('completed')">Completed</button>
+<button onclick="filterTasks('pending')">Pending</button>
+
+<form id="taskForm">
+    <input type="text" id="taskInput" placeholder="Enter task" />
+    <button type="submit">Add</button>
+</form>
+
+<p id="message"></p>
+
+<ul id="taskList"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
